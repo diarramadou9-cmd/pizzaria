@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fffaf0;
+  color: #1f2937;
+  text-align: center;
+}
+
+.entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #b91c1c;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.entete nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: bold;
+}
+
+.banniere {
+  padding: 80px 20px;
+  background-color: #fef3c7;
+}
+
+.banniere h1 {
+  font-size: 40px;
+  color: #991b1b;
+  margin-bottom: 15px;
+}
+
+.bouton-commander {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 30px;
+  background-color: #15803d;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.section-pizzas {
+  padding: 60px 20px;
+}
+
+.grille-pizzas {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 35px;
+  flex-wrap: wrap;
+}
+
+.pizza {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 260px;
+  border: 2px solid #fde68a;
+}
+
+.prix {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #b91c1c;
+}
+
+.pied-page {
+  margin-top: 60px;
+  padding: 30px 20px;
+  background-color: #1f2937;
+  color: white;
+}
+.photo-pizza {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px
+}
+@media (max-width: 600px) {
+  .entete {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .entete nav a {
+    margin: 0 10px;
+  }
+}
+
