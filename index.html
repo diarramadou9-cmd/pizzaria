@@ -1,47 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> DM Studio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DM Studio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav class="menu">
-  <span class="logo">DM Studio</span>
-  <div class="liens">
-    <a href="#services">Services</a>
-    <a href="#contact">Contact</a>
+
+  <nav class="menu">
+    <span class="logo">DM Studio</span>
+    <div class="liens">
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <h1>Bienvenue sur mon premier site !</h1>
+  <p>Je commence ma carrière de développeur web.</p>
+  <button onclick="direBonjour()">Clique ici</button>
+
+  <div id="services" class="cartes">
+    <div class="carte">
+      <h2>Création de Sites</h2>
+      <p>Des sites modernes, rapides et adaptés aux téléphones.</p>
+      <a href="https://diarramadou9-cmd.github.io/pizzeria/" target="_blank" style="color: #38bdf8; font-weight: bold;">Voir un exemple (Pizzeria) →</a>
+
+    </div>
+    <div class="carte">
+      <h2>Automatisation & IA</h2>
+      <p>Gain de temps pour les professionnels grâce aux outils intelligents.</p>
+    </div>
   </div>
-</nav>
-   <h1>Bienvenue sur mon premier site !</h1> 
-   <p>Je commence ma carrière de développeur web.</p>
-<button onclick="direBonjour()">Clique ici</button>
-<div id="services" class="cartes">
 
-  <div class="carte">
-    <h2>Création de Sites</h2>
-    <p>Des sites modernes, rapides et adaptés aux téléphones.</p>
-    <a href="https://github.io" target="_blank" style="color: #38bdf8; font-weight: bold;">Voir un exemple (Pizzeria) →</a>
+  <footer id="contact" class="pied-page">
+    <h3>Un projet de site web ?</h3>
+    <p>Discutons-en ensemble dès aujourd'hui.</p>
+    <a href="mailto:contacte.dmstudio31@gmail.com" class="bouton-contact">Me contacter par e-mail</a>
+  </footer>
 
-  </div>
-  <div class="carte">
-    <h2>Automatisation & IA</h2>
-    <p>Gain de temps pour les professionnels grâce aux outils intelligents.</p>
-  </div>
-</div>
+  <script>
+    function direBonjour() {
+      alert("Bravo ! Votre premier bouton interactif fonctionne !");
+    }
+  </script>
 
-<footer id="contact" class="pied-page">
-  <h3>Un projet de site web ?</h3>
-  <p>Discutons-en ensemble dès aujourd'hui.</p>
-  <
-</footer><a href="mailto:contacte.dmstudio31@gmail.com" class="bouton-contact">Me contacter par
- e-mail</a>
-
-<script>
-  function direBonjour() {
-    alert("Bravo ! Votre premier bouton interactif fonctionne !");
-  }
-</script>
 </body>
 </html>
